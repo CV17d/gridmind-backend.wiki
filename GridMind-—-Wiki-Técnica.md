@@ -9,7 +9,6 @@
 7. [Seguridad](#7-seguridad)
 8. [Docker y despliegue](#8-docker-y-despliegue)
 
----
 
 ## 1. Descripción del proyecto
 
