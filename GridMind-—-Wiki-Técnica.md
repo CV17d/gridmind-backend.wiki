@@ -1,10 +1,5 @@
 # GridMind — Wiki Técnica
 
-> **Intelligent Energy Management Platform**  
-> Repositorio: `juansem08/repositoriopruebagrindmide` · Rama: `main` · 87 commits
-
----
-
 ## Tabla de contenidos
 
 1. [Descripción del proyecto](#1-descripción-del-proyecto)
@@ -16,7 +11,7 @@
 7. [Seguridad](#7-seguridad)
 8. [Docker y despliegue](#8-docker-y-despliegue)
 
----
+
 
 ## 1. Descripción del proyecto
 
@@ -33,7 +28,7 @@ GridMind es una plataforma backend de gestión inteligente de energía, construi
 | Contenedor | Docker (multi-stage) |
 | Documentación API | OpenAPI 3 / Swagger |
 
----
+
 
 ## 2. Arquitectura
 
@@ -59,7 +54,7 @@ El proyecto sigue una arquitectura en capas clásica de Spring Boot, separando c
 | `.mvn/wrapper/` | Maven Wrapper para ejecución sin instalación previa de Maven |
 | `test-websocket.html` | Herramienta de prueba manual para la conexión WebSocket |
 
----
+
 
 ## 3. Estructura de archivos
 
@@ -98,7 +93,7 @@ repositoriopruebagrindmide/
 | GroupId Maven | `com.gridmind` |
 | ArtifactId Maven | `backend` |
 
----
+
 
 ## 4. Dependencias
 
@@ -130,7 +125,7 @@ repositoriopruebagrindmide/
 | `springdoc-openapi-starter-webmvc-ui` | 2.8.0 | Swagger UI / OpenAPI 3 automático |
 | `spring-security-test` | test | Utilidades de prueba para Spring Security |
 
----
+
 
 ## 5. Instalación y configuración
 
@@ -176,7 +171,7 @@ Con el servidor corriendo, acceder a:
 http://localhost:8080/swagger-ui.html
 ```
 
----
+
 
 ## 6. API REST
 
@@ -208,7 +203,7 @@ http://localhost:8080/swagger-ui.html
 
 Para probar WebSocket manualmente, abrir el archivo `test-websocket.html` en el navegador con el servidor en ejecución.
 
----
+
 
 ## 7. Seguridad
 
@@ -233,7 +228,7 @@ El proyecto implementa autenticación stateless mediante **JSON Web Tokens (JWT)
 | `UserDetailsService` | Carga el usuario desde PostgreSQL para que Spring Security lo valide |
 | `PasswordEncoder` | BCrypt para almacenamiento seguro de contraseñas |
 
----
+
 
 ## 8. Docker y despliegue
 
@@ -271,8 +266,4 @@ docker run -p 8080:8080 \
   gridmind-backend
 ```
 
-> **Nota:** La imagen base usa Java 21 (Temurin) mientras que el `pom.xml` configura `java.version=17`. El JAR compilado con target 17 ejecuta correctamente sobre JRE 21.
 
----
-
-*GridMind Wiki · generado mayo 2026*
